@@ -1,0 +1,13 @@
+API- gjWCMPcFIM6FINSqv6bsivbP0nxHevuw0Rwj54N8gAB4H7FnaeOFdbjzaEybQcAq
+curl --location --request POST 'https://ap-south-1.aws.data.mongodb-api.com/app/data-
+ikusgre/endpoint/data/v1/action/findOne' \
+--header 'Content-Type: application/json' \
+--header 'Access-Control-Request-Headers: *' \
+--header 'api-key: gjWCMPcFIM6FINSqv6bsivbP0nxHevuw0Rwj54N8gAB4H7FnaeOFdbjzaEybQcAq' \
+--data-raw '{
+    "collection":"<COLLECTION_NAME>",
+    "database":"<DATABASE_NAME>",
+    "dataSource":"NewAiWorld",
+    "projection": {"_id": 1}
+}'
+https://ap-south-1.aws.data.mongodb-api.com/app/data-ikusgre/endpoint/data/v1
